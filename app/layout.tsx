@@ -56,6 +56,9 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     robots: 'index, follow',
     keywords: 'scholarships, fully funded, study abroad, free education, international students',
+    verification: {
+      google: '7gxeYb4YvUiZxe4lJojl1XWgcaHq319wf9bM8c3X0YU',
+    },
   };
 }
 

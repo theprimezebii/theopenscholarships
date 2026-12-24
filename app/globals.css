@@ -14,12 +14,13 @@
   }
 
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  html { scroll-behavior: smooth; }
+  html { scroll-behavior: smooth; overflow-x: clip; }
   body {
     font-family: var(--font-inter), system-ui, -apple-system, sans-serif;
     color: var(--text-primary);
     background: var(--background);
     line-height: 1.6;
+    overflow-x: clip;
   }
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-cormorant), Georgia, serif;
