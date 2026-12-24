@@ -271,18 +271,18 @@ export default function Header() {
           </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden md:flex items-center justify-center flex-1 gap-0.5 mx-4">
+          <nav className="hidden md:flex items-center justify-center flex-1 min-w-0 gap-0.5 lg:gap-1 mx-2 lg:mx-4">
             {/* Programmes (UPDATED: two columns only, link under second column) */}
             <div className="relative" onMouseEnter={() => handleMouseEnter('Programmes')} onMouseLeave={handleMouseLeave}>
               <button
-                className={`flex items-center gap-1.5 px-2.5 lg:px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Programmes' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
+                className={`flex items-center gap-1.5 px-1.5 lg:px-2 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Programmes' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
                 style={{ color: openDropdown === 'Programmes' ? 'white' : settings.headerTextColor || '#1A1A1A' }}
               >
                 <GraduationCap className="w-4 h-4" /> Programmes
                 <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${openDropdown === 'Programmes' ? 'rotate-180' : ''}`} />
               </button>
               {openDropdown === 'Programmes' && (
-                <div className="absolute top-full left-1/2 transform -translate-x-1/2 mt-2 w-[700px] bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden z-50">
+                <div className="absolute top-full left-0 mt-2 w-[min(640px,calc(100vw-2rem))] bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden z-50">
                   <div className="grid grid-cols-2 gap-0">
 
                     {/* Column 2: Fields of Study (all 10 disciplines) + link at bottom */}
@@ -322,14 +322,14 @@ export default function Header() {
             {/* Universities (unchanged) */}
             <div className="relative" onMouseEnter={() => handleMouseEnter('Universities')} onMouseLeave={handleMouseLeave}>
               <button
-                className={`flex items-center gap-1.5 px-2.5 lg:px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Universities' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
+                className={`flex items-center gap-1.5 px-1.5 lg:px-2 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Universities' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
                 style={{ color: openDropdown === 'Universities' ? 'white' : settings.headerTextColor || '#1A1A1A' }}
               >
                 <Building2 className="w-4 h-4" /> Universities
                 <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${openDropdown === 'Universities' ? 'rotate-180' : ''}`} />
               </button>
               {openDropdown === 'Universities' && (
-                <div className="absolute top-full left-1/2 transform -translate-x-1/2 mt-2 w-[700px] bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden z-50">
+                <div className="absolute top-full left-0 mt-2 w-[min(640px,calc(100vw-2rem))] bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden z-50">
                   <div className="grid grid-cols-2 gap-0">
                     <div className="p-6 border-r border-gray-100">
                       <h3 className="font-semibold text-[#0B3B2F] text-sm mb-4">By Discipline</h3>
@@ -364,7 +364,7 @@ export default function Header() {
             {/* Destinations (unchanged) */}
             <div className="relative" onMouseEnter={() => handleMouseEnter('Destinations')} onMouseLeave={handleMouseLeave}>
               <button
-                className={`flex items-center gap-1.5 px-2.5 lg:px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Destinations' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
+                className={`flex items-center gap-1.5 px-1.5 lg:px-2 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Destinations' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
                 style={{ color: openDropdown === 'Destinations' ? 'white' : settings.headerTextColor || '#1A1A1A' }}
               >
                 <Globe2 className="w-4 h-4" /> Destinations
@@ -405,7 +405,7 @@ export default function Header() {
             {/* Funding (unchanged) */}
             <div className="relative" onMouseEnter={() => handleMouseEnter('Funding')} onMouseLeave={handleMouseLeave}>
               <button
-                className={`flex items-center gap-1.5 px-2.5 lg:px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Funding' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
+                className={`flex items-center gap-1.5 px-1.5 lg:px-2 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Funding' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
                 style={{ color: openDropdown === 'Funding' ? 'white' : settings.headerTextColor || '#1A1A1A' }}
               >
                 <Award className="w-4 h-4" /> Funding
@@ -431,7 +431,7 @@ export default function Header() {
             {/* Free Courses (unchanged – but ensure filters work) */}
             <div className="relative" onMouseEnter={() => handleMouseEnter('Courses')} onMouseLeave={handleMouseLeave}>
               <button
-                className={`flex items-center gap-1.5 px-2.5 lg:px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Courses' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
+                className={`flex items-center gap-1.5 px-1.5 lg:px-2 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Courses' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
                 style={{ color: openDropdown === 'Courses' ? 'white' : settings.headerTextColor || '#1A1A1A' }}
               >
                 <BookOpen className="w-4 h-4" /> Courses
@@ -465,7 +465,7 @@ export default function Header() {
             {/* Resources (unchanged) */}
             <div className="relative" onMouseEnter={() => handleMouseEnter('Resources')} onMouseLeave={handleMouseLeave}>
               <button
-                className={`flex items-center gap-1.5 px-2.5 lg:px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Resources' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
+                className={`flex items-center gap-1.5 px-1.5 lg:px-2 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'Resources' ? 'bg-[#0B3B2F] text-white hover:bg-[#1A5D4A] hover:text-white' : ''}`}
                 style={{ color: openDropdown === 'Resources' ? 'white' : settings.headerTextColor || '#1A1A1A' }}
               >
                 <BookOpen className="w-4 h-4" /> Resources
@@ -550,7 +550,7 @@ export default function Header() {
             {socialLinks.length > 0 && (
               <div className="relative" onMouseEnter={() => handleMouseEnter('FollowUs')} onMouseLeave={handleMouseLeave}>
                 <button
-                  className={`flex items-center gap-1.5 px-2.5 lg:px-3 py-2 rounded-lg text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'FollowUs' ? 'bg-gray-100 text-gray-900' : ''}`}
+                  className={`flex items-center gap-1.5 px-1.5 lg:px-2 xl:px-3 py-2 rounded-lg text-xs xl:text-sm font-medium whitespace-nowrap transition-all hover:bg-gray-50 ${openDropdown === 'FollowUs' ? 'bg-gray-100 text-gray-900' : ''}`}
                   style={{ color: openDropdown === 'FollowUs' ? '#1A1A1A' : settings.headerTextColor || '#1A1A1A' }}
                 >
                   <Share2 className="w-4 h-4" /> Follow
@@ -574,7 +574,7 @@ export default function Header() {
 
           {/* Desktop CTA */}
           <div className="hidden md:flex items-center gap-2 flex-shrink-0">
-            <Link href="/scholarships" className="bg-gradient-to-r from-[#0B3B2F] to-[#1A5D4A] text-white px-5 py-2 rounded-xl text-sm font-medium hover:shadow-md hover:scale-105 transition-all whitespace-nowrap">
+            <Link href="/scholarships" className="bg-gradient-to-r from-[#0B3B2F] to-[#1A5D4A] text-white px-3 lg:px-4 xl:px-5 py-2 rounded-xl text-xs xl:text-sm font-medium hover:shadow-md hover:scale-105 transition-all whitespace-nowrap">
               Find Scholarships
             </Link>
           </div>
